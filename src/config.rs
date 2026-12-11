@@ -27,5 +27,5 @@ pub const DESIGNERS: &[&str] = &[
 
 pub const TRANSLATORS_CREDIT: &str = "\
 Türkçe (TR) & Kuzey Kıbrıs Türkçesi (tr_CY): İbrahim Özgür ERİŞEN & Antigravity\n\
-Azərbaycan türkcəsi (az): Antigravity\n\
+Azərbaycan dili (az) & Башҡортса (ba): Antigravity\n\
 English (US & UK), Deutsch, Français, Español, Русский: Antigravity";

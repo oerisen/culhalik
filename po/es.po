@@ -524,3 +524,30 @@ msgstr "No disponible"
 
 msgid "Active Graphviz Plugins"
 msgstr "Complementos activos de Graphviz"
+
+msgid "System Default"
+msgstr "Predeterminado del sistema"
+
+msgid "Support Education…"
+msgstr "Apoyar la educación…"
+
+msgid "Support Education"
+msgstr "Apoyar la educación"
+
+msgid "Support Education (Donations)"
+msgstr "Apoyar la educación (Donaciones)"
+
+msgid "Culhalik is completely free and open-source (Apache-2.0). If you wish, you can support ÇYDD or Darüşşafaka by writing 'Culhalik' in the donation note."
+msgstr "Culhalik es completamente gratuito y de código abierto (Apache-2.0). Si lo deseas, puedes apoyar a ÇYDD o Darüşşafaka escribiendo 'Culhalik' en la nota de donación."
+
+msgid "Online General Donation — Note: Culhalik"
+msgstr "Donación general en línea — Nota: Culhalik"
+
+msgid "Online Donation — Note: Culhalik"
+msgstr "Donación en línea — Nota: Culhalik"
+
+msgid "Donate: ÇYDD (Note: Culhalik)"
+msgstr "Donar: ÇYDD (Nota: Culhalik)"
+
+msgid "Donate: Darüşşafaka (Note: Culhalik)"
+msgstr "Donar: Darüşşafaka (Nota: Culhalik)"

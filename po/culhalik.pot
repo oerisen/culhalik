@@ -1,6 +1,6 @@
 # Culhalik — Graphviz DOT Editor Translation Template
 # Copyright (C) 2026 İbrahim Özgür ERİŞEN & Antigravity (Google DeepMind AI)
-# This file is distributed under the same license as the nokta package.
+# This file is distributed under the same license as the culhalik package.
 msgid ""
 msgstr ""
 "Project-Id-Version: culhalik 0.1.4\n"
@@ -524,4 +524,31 @@ msgid "Not available"
 msgstr ""
 
 msgid "Active Graphviz Plugins"
+msgstr ""
+
+msgid "System Default"
+msgstr ""
+
+msgid "Support Education…"
+msgstr ""
+
+msgid "Support Education"
+msgstr ""
+
+msgid "Support Education (Donations)"
+msgstr ""
+
+msgid "Culhalik is completely free and open-source (Apache-2.0). If you wish, you can support ÇYDD or Darüşşafaka by writing 'Culhalik' in the donation note."
+msgstr ""
+
+msgid "Online General Donation — Note: Culhalik"
+msgstr ""
+
+msgid "Online Donation — Note: Culhalik"
+msgstr ""
+
+msgid "Donate: ÇYDD (Note: Culhalik)"
+msgstr ""
+
+msgid "Donate: Darüşşafaka (Note: Culhalik)"
 msgstr ""

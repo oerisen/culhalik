@@ -22,8 +22,18 @@ where
         .title(t("Language"))
         .build();
 
-    let lang_names: Vec<&str> = SUPPORTED_LANGUAGES.iter().map(|l| l.native_name).collect();
-    let lang_model = gtk4::StringList::new(&lang_names);
+    let lang_labels: Vec<String> = SUPPORTED_LANGUAGES
+        .iter()
+        .map(|l| {
+            if l.code == "system" {
+                t("System Default")
+            } else {
+                l.native_name.to_string()
+            }
+        })
+        .collect();
+    let lang_refs: Vec<&str> = lang_labels.iter().map(String::as_str).collect();
+    let lang_model = gtk4::StringList::new(&lang_refs);
     let current_lang = settings.borrow().language.clone();
     let selected_idx = SUPPORTED_LANGUAGES
         .iter()

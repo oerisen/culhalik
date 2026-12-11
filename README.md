@@ -1,4 +1,4 @@
-<p align="center">
+git pull<p align="center">
   <img src="data/icons/hicolor/scalable/apps/io.github.oerisen.Culhalik.svg" alt="Culhalik" width="112" height="112" />
 </p>
 

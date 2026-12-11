@@ -620,7 +620,7 @@ impl CulhalikWindow {
         app_sec.append(Some(&t("Preferences")), Some("win.preferences"));
         app_sec.append(Some(&t("Keyboard Shortcuts")), Some("win.shortcuts"));
         app_sec.append(Some(&t("Help & Environment")), Some("win.help"));
-        app_sec.append(Some("Eğitime Destek Ol…"), Some("win.donate"));
+        app_sec.append(Some(&t("Support Education…")), Some("win.donate"));
         app_sec.append(Some(&t("About Culhalik")), Some("win.about"));
         primary_menu.append_section(None, &app_sec);
         self.primary_menu_btn.set_menu_model(Some(&primary_menu));

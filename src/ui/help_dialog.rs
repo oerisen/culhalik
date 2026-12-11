@@ -17,7 +17,11 @@ pub fn show(parent: &impl IsA<gtk4::Widget>) {
 
     let page = adw::PreferencesPage::new();
 
-    // 1. What is Culhalik & Graphviz DOT?
+    // 1. Support Education (Voluntary Donations) — shown at the top
+    let support_group = build_support_education_group(parent);
+    page.add(&support_group);
+
+    // 2. What is Culhalik & Graphviz DOT?
     let intro_group = adw::PreferencesGroup::builder()
         .title(t("What is Culhalik & Graphviz DOT?"))
         .build();
@@ -138,10 +142,6 @@ pub fn show(parent: &impl IsA<gtk4::Widget>) {
     guide_group.add(&guide_box);
     page.add(&guide_group);
 
-    // 5. Support Education (Voluntary Donations)
-    let support_group = build_support_education_group(parent);
-    page.add(&support_group);
-
     let scrolled = gtk4::ScrolledWindow::builder()
         .hscrollbar_policy(gtk4::PolicyType::Never)
         .child(&page)
@@ -186,19 +186,21 @@ pub fn show_donate(parent: &impl IsA<gtk4::Widget>) {
 
 fn build_support_education_group(parent: &impl IsA<gtk4::Widget>) -> adw::PreferencesGroup {
     let group = adw::PreferencesGroup::builder()
-        .title("Eğitime Destek / Support Education")
-        .description("Culhalik tamamen ücretsiz ve açık kaynaklıdır (Apache-2.0). Dilerseniz bağış açıklama kısmına 'Culhalik' yazarak ÇYDD veya Darüşşafaka'ya destek olabilirsiniz.")
+        .title(t("Support Education"))
+        .description(t("Culhalik is completely free and open-source (Apache-2.0). If you wish, you can support ÇYDD or Darüşşafaka by writing 'Culhalik' in the donation note."))
         .build();
 
+    let cydd_sub = t("Online General Donation — Note: Culhalik");
+    let dar_sub = t("Online Donation — Note: Culhalik");
     for (title, subtitle, url) in [
         (
             "Çağdaş Yaşamı Destekleme Derneği (ÇYDD)",
-            "Online Genel Bağış — Açıklama: Culhalik",
+            cydd_sub.as_str(),
             crate::config::CYDD_DONATE_URL,
         ),
         (
             "Darüşşafaka Cemiyeti",
-            "Online Bağış — Açıklama: Culhalik",
+            dar_sub.as_str(),
             crate::config::DARUSSAFAKA_DONATE_URL,
         ),
     ] {

@@ -16,11 +16,11 @@ pub struct LanguageOption {
 }
 
 pub const SUPPORTED_LANGUAGES: &[LanguageOption] = &[
-    LanguageOption { code: "system", native_name: "System / Sistem" },
+    LanguageOption { code: "system", native_name: "System Default" },
     LanguageOption { code: "tr", native_name: "Türkçe (Türkiye)" },
     LanguageOption { code: "tr_CY", native_name: "Türkçe (Kuzey Kıbrıs)" },
-    LanguageOption { code: "az", native_name: "Azərbaycan türkcəsi" },
-    LanguageOption { code: "ba", native_name: "Башҡортса (Başkurt Türkçesi)" },
+    LanguageOption { code: "az", native_name: "Azərbaycan dili" },
+    LanguageOption { code: "ba", native_name: "Башҡортса" },
     LanguageOption { code: "en_GB", native_name: "English (UK)" },
     LanguageOption { code: "en_US", native_name: "English (US)" },
     LanguageOption { code: "de", native_name: "Deutsch" },
