@@ -17,11 +17,9 @@
   ],
   "build-options": {
     "append-path": "/usr/lib/sdk/rust-stable/bin",
-    "build-args": [
-      "--share=network"
-    ],
     "env": {
-      "CARGO_HOME": "/run/build/culhalik/cargo"
+      "CARGO_HOME": "/run/build/culhalik/cargo",
+      "CARGO_NET_OFFLINE": "true"
     }
   },
   "modules": [
@@ -185,7 +183,7 @@
       "sources": [
         {
           "type": "git",
-          "path": "https://github.com/oerisen/culhalik.git",
+          "url": "https://github.com/oerisen/culhalik.git",
           "tag": "v0.1.6",
           "commit": "bebba68d90892eadac39dc91e14de3b6959b8a1d"
         },
