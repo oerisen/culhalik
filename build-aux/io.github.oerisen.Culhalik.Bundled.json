@@ -11,7 +11,8 @@
     "--share=ipc",
     "--socket=fallback-x11",
     "--socket=wayland",
-    "--device=dri"
+    "--device=dri",
+    "--filesystem=xdg-documents"
   ],
   "build-options": {
     "append-path": "/usr/lib/sdk/rust-stable/bin",
@@ -24,6 +25,9 @@
     {
       "name": "gts",
       "buildsystem": "simple",
+      "build-options": {
+        "cflags": "-std=gnu17 -w"
+      },
       "cleanup": [
         "/include",
         "/lib/*.la",
@@ -43,8 +47,8 @@
       "build-commands": [
         "autoreconf -fi",
         "sed -i 's|netpbm=\"true\"|netpbm=\"false\"|g' configure",
-        "./configure --prefix=/app --libdir=/app/lib --disable-static CFLAGS=\"${CFLAGS:-} -std=gnu17\" LIBS=\"-lm\"",
-        "make -j1",
+        "./configure --quiet --prefix=/app --libdir=/app/lib --disable-static CFLAGS=\"${CFLAGS:-} -std=gnu17\" LIBS=\"-lm\"",
+        "make -s -j1",
         "make install"
       ],
       "sources": [
@@ -59,7 +63,7 @@
       "name": "libgd",
       "buildsystem": "autotools",
       "build-options": {
-        "cflags": "-std=gnu17"
+        "cflags": "-std=gnu17 -w"
       },
       "cleanup": [
         "/include",
@@ -80,6 +84,8 @@
         "/bin/webpng"
       ],
       "config-opts": [
+        "--quiet",
+        "--enable-silent-rules",
         "--libdir=/app/lib",
         "--disable-static",
         "--without-x",
@@ -100,6 +106,9 @@
     {
       "name": "graphviz",
       "buildsystem": "autotools",
+      "build-options": {
+        "cflags": "-std=gnu17 -w"
+      },
       "cleanup": [
         "/include",
         "/lib/*.la",
@@ -108,6 +117,8 @@
         "/share/graphviz/doc"
       ],
       "config-opts": [
+        "--quiet",
+        "--enable-silent-rules",
         "--libdir=/app/lib",
         "--disable-static",
         "--disable-man-pdfs",
@@ -180,15 +191,10 @@
       ],
       "sources": [
         {
-          "type": "dir",
-          "path": "..",
-          "skip": [
-            ".git",
-            "target",
-            "_build",
-            ".flatpak-builder",
-            "build-dir"
-          ]
+          "type": "git",
+          "url": "https://github.com/oerisen/culhalik.git",
+          "tag": "v0.1.6",
+          "commit": "9a4f294f11a6ca0e750b794d75020ef49c1bc2ec"
         },
         "cargo-sources.json"
       ]
