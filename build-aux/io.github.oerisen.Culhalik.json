@@ -195,7 +195,7 @@
           "type": "git",
           "url": "https://github.com/oerisen/culhalik.git",
           "tag": "v0.1.6",
-          "commit": "bebba68d90892eadac39dc91e14de3b6959b8a1d"
+          "commit": "9a4f294f11a6ca0e750b794d75020ef49c1bc2ec"
         },
         "cargo-sources.json"
       ]
