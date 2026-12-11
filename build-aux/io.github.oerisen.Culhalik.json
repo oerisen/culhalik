@@ -184,15 +184,10 @@
       ],
       "sources": [
         {
-          "type": "dir",
-          "path": "..",
-          "skip": [
-            ".git",
-            "target",
-            "_build",
-            ".flatpak-builder",
-            "build-dir"
-          ]
+          "type": "git",
+          "path": "https://github.com/oerisen/culhalik.git",
+          "tag": "v0.1.6",
+          "commit": "bebba68d90892eadac39dc91e14de3b6959b8a1d"
         },
         "cargo-sources.json"
       ]
