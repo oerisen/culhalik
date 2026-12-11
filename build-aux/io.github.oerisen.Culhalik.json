@@ -17,8 +17,7 @@
   "build-options": {
     "append-path": "/usr/lib/sdk/rust-stable/bin",
     "env": {
-      "CARGO_HOME": "/run/build/culhalik/cargo",
-      "CARGO_NET_OFFLINE": "true"
+      "CARGO_HOME": "/run/build/culhalik/cargo"
     }
   },
   "modules": [
