@@ -26,6 +26,9 @@
     {
       "name": "gts",
       "buildsystem": "simple",
+      "build-options": {
+        "cflags": "-std=gnu17 -w"
+      },
       "cleanup": [
         "/include",
         "/lib/*.la",
@@ -45,8 +48,8 @@
       "build-commands": [
         "autoreconf -fi",
         "sed -i 's|netpbm=\"true\"|netpbm=\"false\"|g' configure",
-        "./configure --prefix=/app --libdir=/app/lib --disable-static CFLAGS=\"${CFLAGS:-} -std=gnu17\" LIBS=\"-lm\"",
-        "make -j1",
+        "./configure --quiet --prefix=/app --libdir=/app/lib --disable-static CFLAGS=\"${CFLAGS:-} -std=gnu17\" LIBS=\"-lm\"",
+        "make -s -j1",
         "make install"
       ],
       "sources": [
@@ -61,7 +64,7 @@
       "name": "libgd",
       "buildsystem": "autotools",
       "build-options": {
-        "cflags": "-std=gnu17"
+        "cflags": "-std=gnu17 -w"
       },
       "cleanup": [
         "/include",
@@ -82,6 +85,8 @@
         "/bin/webpng"
       ],
       "config-opts": [
+        "--quiet",
+        "--enable-silent-rules",
         "--libdir=/app/lib",
         "--disable-static",
         "--without-x",
@@ -102,6 +107,9 @@
     {
       "name": "graphviz",
       "buildsystem": "autotools",
+      "build-options": {
+        "cflags": "-std=gnu17 -w"
+      },
       "cleanup": [
         "/include",
         "/lib/*.la",
@@ -110,6 +118,8 @@
         "/share/graphviz/doc"
       ],
       "config-opts": [
+        "--quiet",
+        "--enable-silent-rules",
         "--libdir=/app/lib",
         "--disable-static",
         "--disable-man-pdfs",
