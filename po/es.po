@@ -1,0 +1,526 @@
+# Culhalik — Traducción al español
+# Copyright (C) 2026 İbrahim Özgür ERİŞEN & Antigravity (Google DeepMind AI)
+msgid ""
+msgstr ""
+"Project-Id-Version: culhalik 0.1.4\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled.dot"
+msgstr "Sin_título.dot"
+
+msgid "New Document"
+msgstr "Nuevo documento"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save As…"
+msgstr "Guardar como…"
+
+msgid "Templates"
+msgstr "Plantillas"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Export SVG…"
+msgstr "Exportar como SVG…"
+
+msgid "Export PNG…"
+msgstr "Exportar como PNG…"
+
+msgid "Export PDF…"
+msgstr "Exportar como PDF…"
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Redo"
+msgstr "Rehacer"
+
+msgid "Layout Engine"
+msgstr "Motor de diseño"
+
+msgid "Preferences"
+msgstr "Preferencias"
+
+msgid "Keyboard Shortcuts"
+msgstr "Atajos de teclado"
+
+msgid "Help & Environment"
+msgstr "Ayuda y entorno"
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "About Culhalik"
+msgstr "Acerca de Culhalik"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Toggle Symbol Bar"
+msgstr "Mostrar/ocultar barra de símbolos"
+
+msgid "Select / Inspect (V)"
+msgstr "Seleccionar / Inspeccionar (V)"
+
+msgid "Add Node (N)"
+msgstr "Añadir nodo (N)"
+
+msgid "Connect Edge (E)"
+msgstr "Conectar arista (E)"
+
+msgid "Global Diagram Style"
+msgstr "Estilo global del diagrama"
+
+msgid "Zoom In"
+msgstr "Acercar"
+
+msgid "Zoom Out"
+msgstr "Alejar"
+
+msgid "Reset Zoom"
+msgstr "Restablecer zoom"
+
+msgid "Fit to View"
+msgstr "Ajustar a la vista"
+
+msgid "Background"
+msgstr "Fondo"
+
+msgid "Transparent"
+msgstr "Transparente"
+
+msgid "Font Family"
+msgstr "Tipografía"
+
+msgid "Font Size"
+msgstr "Tamaño de letra"
+
+msgid "Label"
+msgstr "Etiqueta"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Fill Color"
+msgstr "Color de relleno"
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Custom Color"
+msgstr "Color personalizado"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Fix Missing Braces"
+msgstr "Añadir \"}\" faltantes"
+
+msgid "Syntax Error (Line {line}): {msg}"
+msgstr "Error de sintaxis (Línea {line}): {msg}"
+
+msgid "Unclosed block brace detected — last valid preview preserved"
+msgstr "Llave de bloque sin cerrar — se mantiene la última vista válida"
+
+msgid "Graphviz binary not found in PATH"
+msgstr "No se encontró el binario de Graphviz (dot) en PATH"
+
+msgid "Typing… ({ms} ms debounce)"
+msgstr "Escribiendo… (espera {ms} ms)"
+
+msgid "Synced ({ms} ms)"
+msgstr "Actualizado ({ms} ms)"
+
+msgid "Click a node/edge to inspect, or drag from its + port to link"
+msgstr "Haz clic en un nodo/arista para editar o en su punto + para conectar"
+
+msgid "Click anywhere on the canvas to add a new node in the active scope"
+msgstr "Haz clic en el lienzo para insertar un nodo en el bloque activo"
+
+msgid "Click a source node to start connecting an edge"
+msgstr "Haz clic en el nodo de origen para iniciar una arista"
+
+msgid "Click target node to connect from '{src}'"
+msgstr "Haz clic en el nodo destino para conectar desde '{src}'"
+
+msgid "Line {line}"
+msgstr "Línea {line}"
+
+msgid "New Node"
+msgstr "Nuevo nodo"
+
+msgid "Sub-Cluster"
+msgstr "Subgrupo"
+
+msgid "Saved successfully"
+msgstr "Guardado correctamente"
+
+msgid "Exported successfully"
+msgstr "Exportado correctamente"
+
+msgid "Failed to save file: {err}"
+msgstr "Error al guardar el archivo: {err}"
+
+msgid "Failed to export file: {err}"
+msgstr "Error al exportar: {err}"
+
+msgid "Save Changes?"
+msgstr "¿Guardar cambios?"
+
+msgid "Unsaved changes in the current DOT diagram will be lost."
+msgstr "Se perderán los cambios sin guardar en el diagrama DOT actual."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Discard"
+msgstr "Descartar"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Interface Language"
+msgstr "Idioma de la interfaz"
+
+msgid "Follows system locale by default or overrides instantly"
+msgstr "Sigue el idioma del sistema o cambia al instante"
+
+msgid "Editor & Preview"
+msgstr "Editor y vista previa"
+
+msgid "Preview Delay (Debounce)"
+msgstr "Retraso de vista previa (Debounce)"
+
+msgid "Wait time after last keystroke before rendering Graphviz (ms)"
+msgstr "Tiempo de espera tras la última tecla antes de renderizar Graphviz (ms)"
+
+msgid "Editor Font Size"
+msgstr "Tamaño de fuente del editor"
+
+msgid "Show Ergonomic DOT Symbol Bar"
+msgstr "Mostrar barra ergonómica de símbolos DOT"
+
+msgid "Quick buttons for ->, [label=\"…\"], cluster {…}, {rank=same}"
+msgstr "Botones rápidos para ->, [label=\"…\"], cluster {…}, {rank=same}"
+
+msgid "Language changed. Reopen dialogs or continue editing immediately."
+msgstr "Idioma actualizado. Puedes seguir editando al instante."
+
+msgid "What is Culhalik & Graphviz DOT?"
+msgstr "¿Qué son Culhalik y Graphviz DOT?"
+
+msgid "Graphviz is an open-source graph visualization engine that lays out diagrams automatically from declarative DOT code. Culhalik combines a GNOME HIG code editor with live SVG preview and bidirectional visual drawing tools so you can write code or edit visually without losing formatting."
+msgstr "Graphviz es un motor libre de visualización de grafos que organiza diagramas automáticamente a partir de código DOT declarativo. Culhalik combina un editor GNOME HIG con vista previa SVG en vivo y herramientas visuales bidireccionales."
+
+msgid "Runtime Environment"
+msgstr "Entorno de ejecución"
+
+msgid "Packaging & Sandbox"
+msgstr "Empaquetado y aislamiento"
+
+msgid "Flatpak Sandbox"
+msgstr "Entorno aislado Flatpak"
+
+msgid "Native Host Installation"
+msgstr "Instalación nativa del sistema"
+
+msgid "Graphviz Version"
+msgstr "Versión de Graphviz"
+
+msgid "Not Installed"
+msgstr "No instalado"
+
+msgid "Graphviz Binary Path"
+msgstr "Ruta del binario Graphviz"
+
+msgid "Available Layout Engines"
+msgstr "Motores de diseño disponibles"
+
+msgid "GTK / libadwaita"
+msgstr "GTK / libadwaita"
+
+msgid "GNOME Target"
+msgstr "Objetivo GNOME"
+
+msgid "Layout Engines Guide"
+msgstr "Guía de motores de diseño"
+
+msgid "dot: Hierarchical / directed flowcharts (default)\nneato: Spring-model undirected networks (modes: major, KK, hier, ipsep)\nfdp / sfdp: Force-directed large graphs (GTS triangulation / overlap=prism)\ncirco: Circular layouts\ntwopi: Radial tree layouts\nosage: Clustered / nested subgraph layouts\npatchwork: Squarified treemap layouts"
+msgstr "dot: Diagramas de flujo jerárquicos / dirigidos (predeterminado)\nneato: Redes no dirigidas por resortes (modos: major, KK, hier, ipsep)\nfdp / sfdp: Grafos grandes por fuerzas (triangulación GTS / overlap=prism)\ncirco: Diseños circulares\ntwopi: Diseños de árbol radial\nosage: Diseños agrupados / subgrafos anidados\npatchwork: Diseños de mapa de árbol cuadrado (treemap)"
+
+msgid "Quick Drawing Guide"
+msgstr "Guía rápida de dibujo"
+
+msgid "• Click any node or edge in the preview to edit label, shape, and Adwaita fill colors.\n• Use the inner-left vertical OSD tool rail to add nodes, connect edges, or change global diagram font and background.\n• Click the + port on a selected node to connect directly without changing modes.\n• Use the bottom symbol bar to insert ->, [label=\"…\"], and cluster {…} effortlessly on any keyboard layout."
+msgstr "• Haz clic en cualquier nodo o arista para editar etiqueta, forma y colores Adwaita.\n• Usa la barra vertical OSD en el borde interior izquierdo para añadir nodos, conectar aristas o ajustar la tipografía y el fondo.\n• Pulsa el puerto + de un nodo para enlazar directamente sin cambiar de modo.\n• Usa la barra inferior para insertar ->, [label=\"…\"] y cluster {…}."
+
+msgid "Modern GNOME 50+ Graphviz DOT editor with live preview, multilingual support, and visual drawing assistance."
+msgstr "Editor moderno de Graphviz DOT para GNOME 50+ con vista previa en vivo, soporte multilingüe y asistencia visual."
+
+msgid "Clustered Workflow"
+msgstr "Flujo agrupado (Cluster)"
+
+msgid "State Machine (FSM)"
+msgstr "Máquina de estados (FSM)"
+
+msgid "GNOME & Rust Architecture"
+msgstr "Arquitectura GNOME y Rust"
+
+msgid "Undirected Network (neato)"
+msgstr "Red no dirigida (neato)"
+
+msgid "Start"
+msgstr "Inicio"
+
+msgid "Verification Layer"
+msgstr "Capa de verificación"
+
+msgid "Authorized?"
+msgstr "¿Autorizado?"
+
+msgid "Database"
+msgstr "Base de datos"
+
+msgid "Done"
+msgstr "Hecho"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "Skip"
+msgstr "Omitir"
+
+msgid "Idle"
+msgstr "En espera"
+
+msgid "Running"
+msgstr "Ejecutando"
+
+msgid "Retry?"
+msgstr "¿Reintentar?"
+
+msgid "Completed"
+msgstr "Completado"
+
+msgid "start"
+msgstr "iniciar"
+
+msgid "finish"
+msgstr "finalizar"
+
+msgid "timeout"
+msgstr "tiempo agotado"
+
+msgid "again"
+msgstr "repetir"
+
+msgid "Async Core"
+msgstr "Núcleo asíncrono"
+
+msgid "patch"
+msgstr "parche"
+
+msgid "Hub"
+msgstr "Concentrador"
+
+msgid "File Operations"
+msgstr "Operaciones de archivo"
+
+msgid "Editing & Tools"
+msgstr "Edición y herramientas"
+
+msgid "Navigation & View"
+msgstr "Navegación y vista"
+
+msgid "General"
+msgstr "General"
+
+msgid "Open DOT File"
+msgstr "Abrir archivo DOT"
+
+msgid "Save DOT File"
+msgstr "Guardar archivo DOT"
+
+msgid "Quit"
+msgstr "Salir"
+
+msgid "Graphviz Source"
+msgstr "Origen de Graphviz"
+
+msgid "Choose between system Graphviz or bundled/local binary"
+msgstr "Elegir entre Graphviz del sistema o binario integrado/local"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "System (Host)"
+msgstr "Sistema (Anfitrión)"
+
+msgid "Bundled / Local"
+msgstr "Integrado / Local"
+
+msgid "Pan Canvas"
+msgstr "Desplazar el lienzo"
+
+msgid "OK"
+msgstr "Aceptar"
+
+msgid "Graph Type"
+msgstr "Tipo de grafo"
+
+msgid "Directed Graph (digraph)"
+msgstr "Grafo dirigido (digraph)"
+
+msgid "Undirected Graph (graph)"
+msgstr "Grafo no dirigido (graph)"
+
+msgid "Strict Directed (strict digraph)"
+msgstr "Dirigido estricto (strict digraph)"
+
+msgid "Strict Undirected (strict graph)"
+msgstr "No dirigido estricto (strict graph)"
+
+msgid "Structural Profiles"
+msgstr "Perfiles estructurales"
+
+msgid "Tree (Hierarchical)"
+msgstr "Árbol (Jerárquico)"
+
+msgid "DAG (Acyclic Directed)"
+msgstr "DAG (Dirigido acíclico)"
+
+msgid "Insert Subgraph / Cluster"
+msgstr "Insertar subgrafo / clúster"
+
+msgid "Graph type changed to {kind}"
+msgstr "Tipo de grafo cambiado a {kind}"
+
+msgid "Tree profile applied (hierarchical dot)"
+msgstr "Perfil de árbol aplicado (dot jerárquico)"
+
+msgid "Tree warning: cycle detected ({from} -> {to})"
+msgstr "Aviso de árbol: ciclo detectado ({from} -> {to})"
+
+msgid "Tree warning: node '{node}' has multiple parents"
+msgstr "Aviso de árbol: el nodo '{node}' tiene varios padres"
+
+msgid "DAG verified — no cycles detected"
+msgstr "DAG verificado — no se detectaron ciclos"
+
+msgid "DAG warning: cycle detected ({from} -> {to})"
+msgstr "Aviso de DAG: ciclo detectado ({from} -> {to})"
+
+msgid "View Mode"
+msgstr "Modo de vista"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Viewer"
+msgstr "Visor"
+
+msgid "Both"
+msgstr "Ambos"
+
+msgid "Editor Only"
+msgstr "Solo editor"
+
+msgid "Viewer Only"
+msgstr "Solo visor"
+
+msgid "Split View (Both)"
+msgstr "Vista dividida (Ambos)"
+
+msgid "Architecture"
+msgstr "Arquitectura"
+
+msgid "Layout & Routing"
+msgstr "Diseño y enrutamiento"
+
+msgid "Edge Routing"
+msgstr "Enrutamiento de aristas"
+
+msgid "Overlap Removal"
+msgstr "Evitar superposición"
+
+msgid "Neato Mode"
+msgstr "Modo Neato"
+
+msgid "Default"
+msgstr "Predeterminado"
+
+msgid "Curved Splines (spline)"
+msgstr "Splines curvos (spline)"
+
+msgid "Orthogonal (ortho)"
+msgstr "Ortogonal (ortho)"
+
+msgid "Polyline (polyline)"
+msgstr "Polilínea (polyline)"
+
+msgid "Arcs (curved)"
+msgstr "Arcos (curved)"
+
+msgid "Straight Lines (line)"
+msgstr "Líneas rectas (line)"
+
+msgid "None (none)"
+msgstr "Ninguno (none)"
+
+msgid "Triangulation / Prism (prism)"
+msgstr "Triangulación / Prisma (prism)"
+
+msgid "Voronoi (voronoi)"
+msgstr "Voronoi (voronoi)"
+
+msgid "Scale (scale)"
+msgstr "Escalar (scale)"
+
+msgid "Compress (compress)"
+msgstr "Comprimir (compress)"
+
+msgid "Avoid Overlap (false)"
+msgstr "Evitar superposición (false)"
+
+msgid "Allow Overlap (true)"
+msgstr "Permitir superposición (true)"
+
+msgid "Stress Majorization (major)"
+msgstr "Mayorización de tensión (major)"
+
+msgid "Kamada-Kawai (KK)"
+msgstr "Kamada-Kawai (KK)"
+
+msgid "Hierarchical / DigCoLa (hier)"
+msgstr "Jerárquico / DigCoLa (hier)"
+
+msgid "Constrained / IPSEP-CoLa (ipsep)"
+msgstr "Restringido / IPSEP-CoLa (ipsep)"
+
+msgid "Triangulation (GTS)"
+msgstr "Triangulación (GTS)"
+
+msgid "Enabled (sfdp / overlap=prism)"
+msgstr "Habilitada (sfdp / overlap=prism)"
+
+msgid "Not available"
+msgstr "No disponible"
+
+msgid "Active Graphviz Plugins"
+msgstr "Complementos activos de Graphviz"

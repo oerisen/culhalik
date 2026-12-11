@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="culhalik">
+  <schema id="io.github.oerisen.Culhalik" path="/io/github/oerisen/Culhalik/">
+    <key name="language" type="s">
+      <default>'system'</default>
+      <summary>Interface language</summary>
+      <description>Selected UI language code or 'system' to follow system locale.</description>
+    </key>
+    <key name="debounce-ms" type="u">
+      <default>150</default>
+      <summary>Preview debounce delay in milliseconds</summary>
+    </key>
+    <key name="editor-font-size" type="u">
+      <default>11</default>
+      <summary>Editor monospace font size</summary>
+    </key>
+    <key name="show-symbol-bar" type="b">
+      <default>true</default>
+      <summary>Show ergonomic DOT symbol bar</summary>
+    </key>
+    <key name="layout-engine" type="s">
+      <default>'dot'</default>
+      <summary>Default Graphviz layout engine</summary>
+    </key>
+    <key name="view-mode" type="s">
+      <default>'both'</default>
+      <summary>Workspace view mode (editor, preview, or both)</summary>
+    </key>
+  </schema>
+</schemalist>

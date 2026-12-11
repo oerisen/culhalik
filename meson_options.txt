@@ -1,0 +1,14 @@
+option(
+  'profile',
+  type: 'combo',
+  choices: ['default', 'development'],
+  value: 'default',
+  description: 'Build profile (default or development)'
+)
+
+option(
+  'gnome_50',
+  type: 'boolean',
+  value: false,
+  description: 'Enable GNOME 50+ (GTK 4.22 / libadwaita 1.9+) API features'
+)

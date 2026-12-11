@@ -1,0 +1,526 @@
+# Culhalik — Русский перевод
+# Copyright (C) 2026 İbrahim Özgür ERİŞEN & Antigravity (Google DeepMind AI)
+msgid ""
+msgstr ""
+"Project-Id-Version: culhalik 0.1.4\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "Untitled.dot"
+msgstr "Безымянный.dot"
+
+msgid "New Document"
+msgstr "Новый документ"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save As…"
+msgstr "Сохранить как…"
+
+msgid "Templates"
+msgstr "Шаблоны"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Export SVG…"
+msgstr "Экспорт в SVG…"
+
+msgid "Export PNG…"
+msgstr "Экспорт в PNG…"
+
+msgid "Export PDF…"
+msgstr "Экспорт в PDF…"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Redo"
+msgstr "Повторить"
+
+msgid "Layout Engine"
+msgstr "Движок укладки"
+
+msgid "Preferences"
+msgstr "Параметры"
+
+msgid "Keyboard Shortcuts"
+msgstr "Комбинации клавиш"
+
+msgid "Help & Environment"
+msgstr "Справка и среда"
+
+msgid "Help"
+msgstr "Справка"
+
+msgid "About Culhalik"
+msgstr "О приложении Culhalik"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Preview"
+msgstr "Предпросмотр"
+
+msgid "Toggle Symbol Bar"
+msgstr "Показать/скрыть панель символов"
+
+msgid "Select / Inspect (V)"
+msgstr "Выбор / Инспектор (V)"
+
+msgid "Add Node (N)"
+msgstr "Добавить узел (N)"
+
+msgid "Connect Edge (E)"
+msgstr "Соединить ребром (E)"
+
+msgid "Global Diagram Style"
+msgstr "Общий стиль диаграммы"
+
+msgid "Zoom In"
+msgstr "Увеличить"
+
+msgid "Zoom Out"
+msgstr "Уменьшить"
+
+msgid "Reset Zoom"
+msgstr "Сбросить масштаб"
+
+msgid "Fit to View"
+msgstr "Вписать в окно"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Transparent"
+msgstr "Прозрачный"
+
+msgid "Font Family"
+msgstr "Шрифт"
+
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+msgid "Label"
+msgstr "Подпись"
+
+msgid "Shape"
+msgstr "Форма"
+
+msgid "Fill Color"
+msgstr "Цвет заливки"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Custom Color"
+msgstr "Свой цвет"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Fix Missing Braces"
+msgstr "Добавить недостающие \"}\""
+
+msgid "Syntax Error (Line {line}): {msg}"
+msgstr "Ошибка синтаксиса (Строка {line}): {msg}"
+
+msgid "Unclosed block brace detected — last valid preview preserved"
+msgstr "Обнаружена незакрытая скобка блока — сохранён последний корректный вид"
+
+msgid "Graphviz binary not found in PATH"
+msgstr "Исполняемый файл Graphviz (dot) не найден в PATH"
+
+msgid "Typing… ({ms} ms debounce)"
+msgstr "Ввод… (задержка {ms} мс)"
+
+msgid "Synced ({ms} ms)"
+msgstr "Обновлено ({ms} мс)"
+
+msgid "Click a node/edge to inspect, or drag from its + port to link"
+msgstr "Нажмите на узел/ребро для правки или на порт + для быстрой связи"
+
+msgid "Click anywhere on the canvas to add a new node in the active scope"
+msgstr "Нажмите на холст, чтобы добавить узел в активный блок"
+
+msgid "Click a source node to start connecting an edge"
+msgstr "Выберите исходный узел для создания ребра"
+
+msgid "Click target node to connect from '{src}'"
+msgstr "Выберите целевой узел для связи от «{src}»"
+
+msgid "Line {line}"
+msgstr "Строка {line}"
+
+msgid "New Node"
+msgstr "Новый узел"
+
+msgid "Sub-Cluster"
+msgstr "Подгруппа"
+
+msgid "Saved successfully"
+msgstr "Успешно сохранено"
+
+msgid "Exported successfully"
+msgstr "Успешно экспортировано"
+
+msgid "Failed to save file: {err}"
+msgstr "Не удалось сохранить файл: {err}"
+
+msgid "Failed to export file: {err}"
+msgstr "Ошибка экспорта: {err}"
+
+msgid "Save Changes?"
+msgstr "Сохранить изменения?"
+
+msgid "Unsaved changes in the current DOT diagram will be lost."
+msgstr "Несохранённые изменения в текущей диаграмме DOT будут потеряны."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Discard"
+msgstr "Не сохранять"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Interface Language"
+msgstr "Язык интерфейса"
+
+msgid "Follows system locale by default or overrides instantly"
+msgstr "Следует системному языку или переключается мгновенно"
+
+msgid "Editor & Preview"
+msgstr "Редактор и предпросмотр"
+
+msgid "Preview Delay (Debounce)"
+msgstr "Задержка предпросмотра (Debounce)"
+
+msgid "Wait time after last keystroke before rendering Graphviz (ms)"
+msgstr "Ожидание после последнего нажатия клавиши до отрисовки Graphviz (мс)"
+
+msgid "Editor Font Size"
+msgstr "Размер шрифта редактора"
+
+msgid "Show Ergonomic DOT Symbol Bar"
+msgstr "Показывать эргономичную панель символов DOT"
+
+msgid "Quick buttons for ->, [label=\"…\"], cluster {…}, {rank=same}"
+msgstr "Быстрые кнопки для ->, [label=\"…\"], cluster {…}, {rank=same}"
+
+msgid "Language changed. Reopen dialogs or continue editing immediately."
+msgstr "Язык изменён. Можно сразу продолжить работу."
+
+msgid "What is Culhalik & Graphviz DOT?"
+msgstr "Что такое Culhalik и Graphviz DOT?"
+
+msgid "Graphviz is an open-source graph visualization engine that lays out diagrams automatically from declarative DOT code. Culhalik combines a GNOME HIG code editor with live SVG preview and bidirectional visual drawing tools so you can write code or edit visually without losing formatting."
+msgstr "Graphviz — это движок визуализации графов с открытым исходным кодом, автоматически строящий диаграммы по декларативному коду DOT. Culhalik объединяет редактор GNOME HIG, живой предпросмотр SVG и двусторонние визуальные инструменты."
+
+msgid "Runtime Environment"
+msgstr "Среда выполнения"
+
+msgid "Packaging & Sandbox"
+msgstr "Пакет и песочница"
+
+msgid "Flatpak Sandbox"
+msgstr "Песочница Flatpak"
+
+msgid "Native Host Installation"
+msgstr "Системная установка"
+
+msgid "Graphviz Version"
+msgstr "Версия Graphviz"
+
+msgid "Not Installed"
+msgstr "Не установлен"
+
+msgid "Graphviz Binary Path"
+msgstr "Путь к Graphviz"
+
+msgid "Available Layout Engines"
+msgstr "Доступные движки укладки"
+
+msgid "GTK / libadwaita"
+msgstr "GTK / libadwaita"
+
+msgid "GNOME Target"
+msgstr "Целевая платформа GNOME"
+
+msgid "Layout Engines Guide"
+msgstr "Справочник движков укладки"
+
+msgid "dot: Hierarchical / directed flowcharts (default)\nneato: Spring-model undirected networks (modes: major, KK, hier, ipsep)\nfdp / sfdp: Force-directed large graphs (GTS triangulation / overlap=prism)\ncirco: Circular layouts\ntwopi: Radial tree layouts\nosage: Clustered / nested subgraph layouts\npatchwork: Squarified treemap layouts"
+msgstr "dot: Иерархические / ориентированные блок-схемы (по умолчанию)\nneato: Пружинная модель для неориентированных сетей (режимы: major, KK, hier, ipsep)\nfdp / sfdp: Силовая укладка больших графов (триангуляция GTS / overlap=prism)\ncirco: Круговые раскладки\ntwopi: Радиальные древовидные раскладки\nosage: Кластерные / вложенные раскладки подграфов\npatchwork: Плиточные древовидные карты (treemap)"
+
+msgid "Quick Drawing Guide"
+msgstr "Краткое руководство по рисованию"
+
+msgid "• Click any node or edge in the preview to edit label, shape, and Adwaita fill colors.\n• Use the inner-left vertical OSD tool rail to add nodes, connect edges, or change global diagram font and background.\n• Click the + port on a selected node to connect directly without changing modes.\n• Use the bottom symbol bar to insert ->, [label=\"…\"], and cluster {…} effortlessly on any keyboard layout."
+msgstr "• Нажмите на любой узел или ребро в предпросмотре, чтобы изменить подпись, форму и цвета Adwaita.\n• Используйте вертикальную OSD-панель слева в области предпросмотра для добавления узлов, рёбер и настройки шрифта/фона.\n• Нажмите порт + на узле для мгновенного соединения без смены режима.\n• Используйте нижнюю панель символов для вставки ->, [label=\"…\"] и cluster {…}."
+
+msgid "Modern GNOME 50+ Graphviz DOT editor with live preview, multilingual support, and visual drawing assistance."
+msgstr "Современный редактор Graphviz DOT для GNOME 50+ с живым предпросмотром, многоязычностью и визуальной помощью."
+
+msgid "Clustered Workflow"
+msgstr "Групповой рабочий процесс"
+
+msgid "State Machine (FSM)"
+msgstr "Конечный автомат (FSM)"
+
+msgid "GNOME & Rust Architecture"
+msgstr "Архитектура GNOME и Rust"
+
+msgid "Undirected Network (neato)"
+msgstr "Ненаправленная сеть (neato)"
+
+msgid "Start"
+msgstr "Начало"
+
+msgid "Verification Layer"
+msgstr "Слой проверки"
+
+msgid "Authorized?"
+msgstr "Доступ есть?"
+
+msgid "Database"
+msgstr "База данных"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "Skip"
+msgstr "Пропустить"
+
+msgid "Idle"
+msgstr "Ожидание"
+
+msgid "Running"
+msgstr "Выполнение"
+
+msgid "Retry?"
+msgstr "Повторить?"
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "start"
+msgstr "пуск"
+
+msgid "finish"
+msgstr "завершить"
+
+msgid "timeout"
+msgstr "тайм-аут"
+
+msgid "again"
+msgstr "снова"
+
+msgid "Async Core"
+msgstr "Асинхронное ядро"
+
+msgid "patch"
+msgstr "патч"
+
+msgid "Hub"
+msgstr "Узел"
+
+msgid "File Operations"
+msgstr "Операции с файлами"
+
+msgid "Editing & Tools"
+msgstr "Правка и инструменты"
+
+msgid "Navigation & View"
+msgstr "Навигация и вид"
+
+msgid "General"
+msgstr "Общее"
+
+msgid "Open DOT File"
+msgstr "Открыть файл DOT"
+
+msgid "Save DOT File"
+msgstr "Сохранить файл DOT"
+
+msgid "Quit"
+msgstr "Выход"
+
+msgid "Graphviz Source"
+msgstr "Источник Graphviz"
+
+msgid "Choose between system Graphviz or bundled/local binary"
+msgstr "Выбор между системным Graphviz и встроенным/локальным файлом"
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "System (Host)"
+msgstr "Системный (Хост)"
+
+msgid "Bundled / Local"
+msgstr "Встроенный / Локальный"
+
+msgid "Pan Canvas"
+msgstr "Перемещение холста"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "Graph Type"
+msgstr "Тип графа"
+
+msgid "Directed Graph (digraph)"
+msgstr "Ориентированный граф (digraph)"
+
+msgid "Undirected Graph (graph)"
+msgstr "Неориентированный граф (graph)"
+
+msgid "Strict Directed (strict digraph)"
+msgstr "Строгий ориентированный (strict digraph)"
+
+msgid "Strict Undirected (strict graph)"
+msgstr "Строгий неориентированный (strict graph)"
+
+msgid "Structural Profiles"
+msgstr "Структурные профили"
+
+msgid "Tree (Hierarchical)"
+msgstr "Дерево (Иерархическое)"
+
+msgid "DAG (Acyclic Directed)"
+msgstr "DAG (Ациклический ориентированный)"
+
+msgid "Insert Subgraph / Cluster"
+msgstr "Вставить подграф / кластер"
+
+msgid "Graph type changed to {kind}"
+msgstr "Тип графа изменён на {kind}"
+
+msgid "Tree profile applied (hierarchical dot)"
+msgstr "Применён профиль дерева (иерархический dot)"
+
+msgid "Tree warning: cycle detected ({from} -> {to})"
+msgstr "Предупреждение дерева: обнаружен цикл ({from} -> {to})"
+
+msgid "Tree warning: node '{node}' has multiple parents"
+msgstr "Предупреждение дерева: у узла '{node}' несколько родителей"
+
+msgid "DAG verified — no cycles detected"
+msgstr "DAG проверен — циклы не обнаружены"
+
+msgid "DAG warning: cycle detected ({from} -> {to})"
+msgstr "Предупреждение DAG: обнаружен цикл ({from} -> {to})"
+
+msgid "View Mode"
+msgstr "Режим просмотра"
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Viewer"
+msgstr "Просмотр"
+
+msgid "Both"
+msgstr "Оба"
+
+msgid "Editor Only"
+msgstr "Только редактор"
+
+msgid "Viewer Only"
+msgstr "Только просмотр"
+
+msgid "Split View (Both)"
+msgstr "Разделённый вид (Оба)"
+
+msgid "Architecture"
+msgstr "Архитектура"
+
+msgid "Layout & Routing"
+msgstr "Раскладка и трассировка"
+
+msgid "Edge Routing"
+msgstr "Трассировка рёбер"
+
+msgid "Overlap Removal"
+msgstr "Устранение наложений"
+
+msgid "Neato Mode"
+msgstr "Режим Neato"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Curved Splines (spline)"
+msgstr "Сплайны (spline)"
+
+msgid "Orthogonal (ortho)"
+msgstr "Ортогональные (ortho)"
+
+msgid "Polyline (polyline)"
+msgstr "Ломаные (polyline)"
+
+msgid "Arcs (curved)"
+msgstr "Дуги (curved)"
+
+msgid "Straight Lines (line)"
+msgstr "Прямые линии (line)"
+
+msgid "None (none)"
+msgstr "Нет (none)"
+
+msgid "Triangulation / Prism (prism)"
+msgstr "Триангуляция / Призма (prism)"
+
+msgid "Voronoi (voronoi)"
+msgstr "Вороной (voronoi)"
+
+msgid "Scale (scale)"
+msgstr "Масштабирование (scale)"
+
+msgid "Compress (compress)"
+msgstr "Сжатие (compress)"
+
+msgid "Avoid Overlap (false)"
+msgstr "Без наложений (false)"
+
+msgid "Allow Overlap (true)"
+msgstr "Допустить наложения (true)"
+
+msgid "Stress Majorization (major)"
+msgstr "Мажоризация стресса (major)"
+
+msgid "Kamada-Kawai (KK)"
+msgstr "Камада-Каваи (KK)"
+
+msgid "Hierarchical / DigCoLa (hier)"
+msgstr "Иерархический / DigCoLa (hier)"
+
+msgid "Constrained / IPSEP-CoLa (ipsep)"
+msgstr "С ограничениями / IPSEP-CoLa (ipsep)"
+
+msgid "Triangulation (GTS)"
+msgstr "Триангуляция (GTS)"
+
+msgid "Enabled (sfdp / overlap=prism)"
+msgstr "Включена (sfdp / overlap=prism)"
+
+msgid "Not available"
+msgstr "Недоступно"
+
+msgid "Active Graphviz Plugins"
+msgstr "Активные плагины Graphviz"

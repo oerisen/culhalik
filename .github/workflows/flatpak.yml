@@ -1,0 +1,47 @@
+name: Flatpak Multi-Arch Build (x86_64 & arm64)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  flatpak:
+    name: Build Flatpak (${{ matrix.arch }})
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-latest
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
+
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-50
+      options: --privileged
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust SDK Extension (${{ matrix.arch }})
+        run: |
+          flatpak install --noninteractive flathub \
+            "org.freedesktop.Sdk.Extension.rust-stable/${{ matrix.arch }}/25.08"
+
+      - name: Build & bundle Flatpak (${{ matrix.arch }})
+        uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: culhalik-${{ matrix.arch }}.flatpak
+          manifest-path: build-aux/io.github.oerisen.Culhalik.Bundled.json
+          arch: ${{ matrix.arch }}
+          cache-key: flatpak-builder-${{ matrix.arch }}-${{ hashFiles('Cargo.lock', 'build-aux/io.github.oerisen.Culhalik.Bundled.json') }}
+
+      - name: Upload Flatpak bundle (${{ matrix.arch }})
+        uses: actions/upload-artifact@v4
+        with:
+          name: culhalik-flatpak-${{ matrix.arch }}
+          path: culhalik-${{ matrix.arch }}.flatpak

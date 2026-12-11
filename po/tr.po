@@ -1,0 +1,526 @@
+# Culhalik — Türkçe (Türkiye) Çevirisi
+# Copyright (C) 2026 İbrahim Özgür ERİŞEN & Antigravity (Google DeepMind AI)
+msgid ""
+msgstr ""
+"Project-Id-Version: culhalik 0.1.4\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Untitled.dot"
+msgstr "Adsız.dot"
+
+msgid "New Document"
+msgstr "Yeni Belge"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save As…"
+msgstr "Farklı Kaydet…"
+
+msgid "Templates"
+msgstr "Şablonlar"
+
+msgid "Export"
+msgstr "Dışa Aktar"
+
+msgid "Export SVG…"
+msgstr "SVG Olarak Dışa Aktar…"
+
+msgid "Export PNG…"
+msgstr "PNG Olarak Dışa Aktar…"
+
+msgid "Export PDF…"
+msgstr "PDF Olarak Dışa Aktar…"
+
+msgid "Undo"
+msgstr "Geri Al"
+
+msgid "Redo"
+msgstr "Yinele"
+
+msgid "Layout Engine"
+msgstr "Yerleşim Motoru"
+
+msgid "Preferences"
+msgstr "Tercihler"
+
+msgid "Keyboard Shortcuts"
+msgstr "Klavye Kısayolları"
+
+msgid "Help & Environment"
+msgstr "Yardım ve Ortam Bilgisi"
+
+msgid "Help"
+msgstr "Yardım"
+
+msgid "About Culhalik"
+msgstr "Culhalik Hakkında"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Preview"
+msgstr "Ön İzleme"
+
+msgid "Toggle Symbol Bar"
+msgstr "Sembol Çubuğunu Göster/Gizle"
+
+msgid "Select / Inspect (V)"
+msgstr "Seç / İncele (V)"
+
+msgid "Add Node (N)"
+msgstr "Düğüm Ekle (N)"
+
+msgid "Connect Edge (E)"
+msgstr "Bağlantı Çiz (E)"
+
+msgid "Global Diagram Style"
+msgstr "Genel Diyagram Stili"
+
+msgid "Zoom In"
+msgstr "Yakınlaştır"
+
+msgid "Zoom Out"
+msgstr "Uzaklaştır"
+
+msgid "Reset Zoom"
+msgstr "Yakınlaştırmayı Sıfırla"
+
+msgid "Fit to View"
+msgstr "Ekrana Sığdır"
+
+msgid "Background"
+msgstr "Artalan"
+
+msgid "Transparent"
+msgstr "Şeffaf"
+
+msgid "Font Family"
+msgstr "Yazı Tipi"
+
+msgid "Font Size"
+msgstr "Yazı Boyutu"
+
+msgid "Label"
+msgstr "Etiket"
+
+msgid "Shape"
+msgstr "Şekil"
+
+msgid "Fill Color"
+msgstr "Dolgu Rengi"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Custom Color"
+msgstr "Özel Renk"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Fix Missing Braces"
+msgstr "Eksik \"}\" Parantezini Ekle"
+
+msgid "Syntax Error (Line {line}): {msg}"
+msgstr "Sözdizimi Hatası (Satır {line}): {msg}"
+
+msgid "Unclosed block brace detected — last valid preview preserved"
+msgstr "Kapanmamış blok parantezi algılandı — son geçerli ön izleme korundu"
+
+msgid "Graphviz binary not found in PATH"
+msgstr "Graphviz yürütülebilir dosyası (dot) PATH içinde bulunamadı"
+
+msgid "Typing… ({ms} ms debounce)"
+msgstr "Yazılıyor… ({ms} ms bekleme)"
+
+msgid "Synced ({ms} ms)"
+msgstr "Güncel ({ms} ms)"
+
+msgid "Click a node/edge to inspect, or drag from its + port to link"
+msgstr "Düzenlemek için düğüme/kenara tıklayın veya + noktasından bağlantı başlatın"
+
+msgid "Click anywhere on the canvas to add a new node in the active scope"
+msgstr "Aktif kapsam içine yeni düğüm eklemek için tuvale tıklayın"
+
+msgid "Click a source node to start connecting an edge"
+msgstr "Bağlantı başlatmak için kaynak düğüme tıklayın"
+
+msgid "Click target node to connect from '{src}'"
+msgstr "'{src}' düğümünden bağlamak için hedef düğüme tıklayın"
+
+msgid "Line {line}"
+msgstr "Satır {line}"
+
+msgid "New Node"
+msgstr "Yeni Düğüm"
+
+msgid "Sub-Cluster"
+msgstr "Alt Küme"
+
+msgid "Saved successfully"
+msgstr "Başarıyla kaydedildi"
+
+msgid "Exported successfully"
+msgstr "Başarıyla dışa aktarıldı"
+
+msgid "Failed to save file: {err}"
+msgstr "Dosya kaydedilemedi: {err}"
+
+msgid "Failed to export file: {err}"
+msgstr "Dışa aktarma başarısız: {err}"
+
+msgid "Save Changes?"
+msgstr "Değişiklikler Kaydedilsin mi?"
+
+msgid "Unsaved changes in the current DOT diagram will be lost."
+msgstr "Mevcut DOT diyagramındaki kaydedilmemiş değişiklikler kaybolacak."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Discard"
+msgstr "Vazgeç"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Interface Language"
+msgstr "Arayüz Dili"
+
+msgid "Follows system locale by default or overrides instantly"
+msgstr "Varsayılan olarak sistem dilini izler veya anında değiştirir"
+
+msgid "Editor & Preview"
+msgstr "Düzenleyici ve Ön İzleme"
+
+msgid "Preview Delay (Debounce)"
+msgstr "Ön İzleme Gecikmesi (Debounce)"
+
+msgid "Wait time after last keystroke before rendering Graphviz (ms)"
+msgstr "Son tuş basımından sonra Graphviz render bekleme süresi (ms)"
+
+msgid "Editor Font Size"
+msgstr "Düzenleyici Yazı Boyutu"
+
+msgid "Show Ergonomic DOT Symbol Bar"
+msgstr "Ergonomik DOT Sembol Çubuğunu Göster"
+
+msgid "Quick buttons for ->, [label=\"…\"], cluster {…}, {rank=same}"
+msgstr "->, [label=\"…\"], cluster {…} ve {rank=same} için hızlı düğmeler"
+
+msgid "Language changed. Reopen dialogs or continue editing immediately."
+msgstr "Dil güncellendi. Düzenlemeye hemen devam edebilirsiniz."
+
+msgid "What is Culhalik & Graphviz DOT?"
+msgstr "Culhalik ve Graphviz DOT Nedir?"
+
+msgid "Graphviz is an open-source graph visualization engine that lays out diagrams automatically from declarative DOT code. Culhalik combines a GNOME HIG code editor with live SVG preview and bidirectional visual drawing tools so you can write code or edit visually without losing formatting."
+msgstr "Graphviz, bildirimsel DOT kodundan otomatik şema ve çizge yerleştiren açık kaynaklı bir görselleştirme motorudur. Culhalik; GNOME HIG uyumlu kod düzenleyiciyi canlı SVG ön izleme ve çift yönlü görsel çizim araçlarıyla birleştirerek kod biçiminizi bozmadan çalışmanızı sağlar."
+
+msgid "Runtime Environment"
+msgstr "Çalışma Ortamı"
+
+msgid "Packaging & Sandbox"
+msgstr "Paketleme ve Kum Havuzu"
+
+msgid "Flatpak Sandbox"
+msgstr "Flatpak Kum Havuzu"
+
+msgid "Native Host Installation"
+msgstr "Yerel Sistem Kurulumu"
+
+msgid "Graphviz Version"
+msgstr "Graphviz Sürümü"
+
+msgid "Not Installed"
+msgstr "Kurulu Değil"
+
+msgid "Graphviz Binary Path"
+msgstr "Graphviz İkili Yolu"
+
+msgid "Available Layout Engines"
+msgstr "Kullanılabilir Yerleşim Motorları"
+
+msgid "GTK / libadwaita"
+msgstr "GTK / libadwaita"
+
+msgid "GNOME Target"
+msgstr "GNOME Hedefi"
+
+msgid "Layout Engines Guide"
+msgstr "Yerleşim Motorları Rehberi"
+
+msgid "dot: Hierarchical / directed flowcharts (default)\nneato: Spring-model undirected networks (modes: major, KK, hier, ipsep)\nfdp / sfdp: Force-directed large graphs (GTS triangulation / overlap=prism)\ncirco: Circular layouts\ntwopi: Radial tree layouts\nosage: Clustered / nested subgraph layouts\npatchwork: Squarified treemap layouts"
+msgstr "dot: Hiyerarşik / yönlü akış şemaları (varsayılan)\nneato: Yay modeli yönsüz ağlar (kipler: major, KK, hier, ipsep)\nfdp / sfdp: Kuvvet tabanlı büyük çizgeler (GTS üçgenleme / overlap=prism)\ncirco: Dairesel yerleşimler\ntwopi: Radyal ağaç yerleşimleri\nosage: Kümeli / iç içe alt grafik yerleşimleri\npatchwork: Kare ağaç haritası (treemap) yerleşimleri"
+
+msgid "Quick Drawing Guide"
+msgstr "Hızlı Çizim Rehberi"
+
+msgid "• Click any node or edge in the preview to edit label, shape, and Adwaita fill colors.\n• Use the inner-left vertical OSD tool rail to add nodes, connect edges, or change global diagram font and background.\n• Click the + port on a selected node to connect directly without changing modes.\n• Use the bottom symbol bar to insert ->, [label=\"…\"], and cluster {…} effortlessly on any keyboard layout."
+msgstr "• Etiket, şekil ve Adwaita dolgu rengini değiştirmek için ön izlemedeki herhangi bir düğüme veya kenara tıklayın.\n• Düğüm eklemek, bağlantı çizmek veya diyagramın genel yazı tipini ve artalanını değiştirmek için ön izlemenin sol iç kenarındaki dikey OSD araç rayını kullanın.\n• Kip değiştirmeden doğrudan bağlantı kurmak için seçili düğümdeki + noktasına tıklayın.\n• Her klavye düzeninde ->, [label=\"…\"] ve cluster {…} eklemek için alt sembol çubuğunu kullanın."
+
+msgid "Modern GNOME 50+ Graphviz DOT editor with live preview, multilingual support, and visual drawing assistance."
+msgstr "Canlı ön izlemeli, çok dilli ve görsel çizim yardımlı modern GNOME 50+ Graphviz DOT düzenleyicisi."
+
+msgid "Clustered Workflow"
+msgstr "Kümeli İş Akışı"
+
+msgid "State Machine (FSM)"
+msgstr "Durum Makinesi (FSM)"
+
+msgid "GNOME & Rust Architecture"
+msgstr "GNOME ve Rust Mimarisi"
+
+msgid "Undirected Network (neato)"
+msgstr "Yönsüz Ağ Diyagramı (neato)"
+
+msgid "Start"
+msgstr "Başlangıç"
+
+msgid "Verification Layer"
+msgstr "Doğrulama Katmanı"
+
+msgid "Authorized?"
+msgstr "Yetki Var mı?"
+
+msgid "Database"
+msgstr "Veritabanı"
+
+msgid "Done"
+msgstr "Tamamlandı"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "Skip"
+msgstr "Atla"
+
+msgid "Idle"
+msgstr "Beklemede"
+
+msgid "Running"
+msgstr "Çalışıyor"
+
+msgid "Retry?"
+msgstr "Yeniden Dene?"
+
+msgid "Completed"
+msgstr "Tamamlandı"
+
+msgid "start"
+msgstr "başlat"
+
+msgid "finish"
+msgstr "bitir"
+
+msgid "timeout"
+msgstr "zaman aşımı"
+
+msgid "again"
+msgstr "tekrar"
+
+msgid "Async Core"
+msgstr "Eşzamansız Çekirdek"
+
+msgid "patch"
+msgstr "yama"
+
+msgid "Hub"
+msgstr "Merkez"
+
+msgid "File Operations"
+msgstr "Dosya İşlemleri"
+
+msgid "Editing & Tools"
+msgstr "Düzenleme ve Araçlar"
+
+msgid "Navigation & View"
+msgstr "Gezinme ve Görünüm"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Open DOT File"
+msgstr "DOT Dosyası Aç"
+
+msgid "Save DOT File"
+msgstr "DOT Dosyasını Kaydet"
+
+msgid "Quit"
+msgstr "Çık"
+
+msgid "Graphviz Source"
+msgstr "Graphviz Kaynağı"
+
+msgid "Choose between system Graphviz or bundled/local binary"
+msgstr "Sistem Graphviz'i ile dahili/yerel ikili arasında seçim yapın"
+
+msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "System (Host)"
+msgstr "Sistem (Host)"
+
+msgid "Bundled / Local"
+msgstr "Dahili / Yerel"
+
+msgid "Pan Canvas"
+msgstr "Tuvali Kaydır"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Graph Type"
+msgstr "Grafik Türü"
+
+msgid "Directed Graph (digraph)"
+msgstr "Yönlü Grafik (digraph)"
+
+msgid "Undirected Graph (graph)"
+msgstr "Yönsüz Grafik (graph)"
+
+msgid "Strict Directed (strict digraph)"
+msgstr "Tekil Yönlü (strict digraph)"
+
+msgid "Strict Undirected (strict graph)"
+msgstr "Tekil Yönsüz (strict graph)"
+
+msgid "Structural Profiles"
+msgstr "Yapısal Profiller"
+
+msgid "Tree (Hierarchical)"
+msgstr "Ağaç (Hiyerarşik)"
+
+msgid "DAG (Acyclic Directed)"
+msgstr "DAG (Yönlü Çevrimsiz)"
+
+msgid "Insert Subgraph / Cluster"
+msgstr "Alt Grafik / Küme Ekle"
+
+msgid "Graph type changed to {kind}"
+msgstr "Grafik türü {kind} olarak değiştirildi"
+
+msgid "Tree profile applied (hierarchical dot)"
+msgstr "Ağaç profili uygulandı (hiyerarşik dot)"
+
+msgid "Tree warning: cycle detected ({from} -> {to})"
+msgstr "Ağaç uyarısı: çevrim tespit edildi ({from} -> {to})"
+
+msgid "Tree warning: node '{node}' has multiple parents"
+msgstr "Ağaç uyarısı: '{node}' düğümünün birden fazla ebeveyni var"
+
+msgid "DAG verified — no cycles detected"
+msgstr "DAG doğrulandı — çevrim tespit edilmedi"
+
+msgid "DAG warning: cycle detected ({from} -> {to})"
+msgstr "DAG uyarısı: çevrim tespit edildi ({from} -> {to})"
+
+msgid "View Mode"
+msgstr "Görünüm Kipi"
+
+msgid "Editor"
+msgstr "Düzenleyici"
+
+msgid "Viewer"
+msgstr "Gösterici"
+
+msgid "Both"
+msgstr "Her İkisi"
+
+msgid "Editor Only"
+msgstr "Yalnızca Düzenleyici"
+
+msgid "Viewer Only"
+msgstr "Yalnızca Gösterici"
+
+msgid "Split View (Both)"
+msgstr "Bölünmüş Görünüm (Her İkisi)"
+
+msgid "Architecture"
+msgstr "Mimari"
+
+msgid "Layout & Routing"
+msgstr "Yerleşim ve Yönlendirme"
+
+msgid "Edge Routing"
+msgstr "Kenar Yönlendirme"
+
+msgid "Overlap Removal"
+msgstr "Çakışma Giderme"
+
+msgid "Neato Mode"
+msgstr "Neato Kipi"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Curved Splines (spline)"
+msgstr "Eğri Spline (spline)"
+
+msgid "Orthogonal (ortho)"
+msgstr "Dik Açılı (ortho)"
+
+msgid "Polyline (polyline)"
+msgstr "Kırık Çizgi (polyline)"
+
+msgid "Arcs (curved)"
+msgstr "Yaylar (curved)"
+
+msgid "Straight Lines (line)"
+msgstr "Düz Çizgiler (line)"
+
+msgid "None (none)"
+msgstr "Yok (none)"
+
+msgid "Triangulation / Prism (prism)"
+msgstr "Üçgenleme / Prizma (prism)"
+
+msgid "Voronoi (voronoi)"
+msgstr "Voronoi (voronoi)"
+
+msgid "Scale (scale)"
+msgstr "Ölçekle (scale)"
+
+msgid "Compress (compress)"
+msgstr "Sıkıştır (compress)"
+
+msgid "Avoid Overlap (false)"
+msgstr "Çakışmayı Önle (false)"
+
+msgid "Allow Overlap (true)"
+msgstr "Çakışmaya İzin Ver (true)"
+
+msgid "Stress Majorization (major)"
+msgstr "Gerilim Minimizasyonu (major)"
+
+msgid "Kamada-Kawai (KK)"
+msgstr "Kamada-Kawai (KK)"
+
+msgid "Hierarchical / DigCoLa (hier)"
+msgstr "Hiyerarşik / DigCoLa (hier)"
+
+msgid "Constrained / IPSEP-CoLa (ipsep)"
+msgstr "Kısıtlı / IPSEP-CoLa (ipsep)"
+
+msgid "Triangulation (GTS)"
+msgstr "Üçgenleme (GTS)"
+
+msgid "Enabled (sfdp / overlap=prism)"
+msgstr "Etkin (sfdp / overlap=prism)"
+
+msgid "Not available"
+msgstr "Kullanılamıyor"
+
+msgid "Active Graphviz Plugins"
+msgstr "Aktif Graphviz Eklentileri"

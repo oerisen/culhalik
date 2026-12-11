@@ -1,0 +1,101 @@
+/* Culhalik — GNOME HIG & libadwaita Custom Styles */
+
+.nokta-scope-bar {
+  padding: 4px 10px;
+  border-bottom: 1px solid @borders;
+  background-color: alpha(@window_fg_color, 0.03);
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.nokta-type-btn button {
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: 600;
+  min-height: 22px;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background-color: alpha(@accent_bg_color, 0.14);
+  color: @accent_color;
+}
+
+.nokta-type-btn button:hover {
+  background-color: alpha(@accent_bg_color, 0.24);
+}
+
+.nokta-symbol-bar {
+  padding: 5px 8px;
+  border-top: 1px solid @borders;
+  background-color: alpha(@window_fg_color, 0.03);
+}
+
+.nokta-symbol-btn {
+  font-family: monospace;
+  font-size: 12px;
+  min-height: 28px;
+  padding: 2px 8px;
+}
+
+.nokta-osd-rail {
+  padding: 6px;
+  border-radius: 12px;
+  background-color: alpha(@view_bg_color, 0.92);
+  border: 1px solid @borders;
+  box-shadow: 0 2px 8px alpha(black, 0.14);
+}
+
+.nokta-osd-rail button {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px;
+}
+
+.nokta-status-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background-color: alpha(@view_bg_color, 0.9);
+  border: 1px solid @borders;
+  font-family: monospace;
+  font-size: 11px;
+}
+
+.nokta-swatch {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid alpha(@window_fg_color, 0.25);
+}
+
+.nokta-swatch-blue   { background-color: #dbeafe; }
+.nokta-swatch-green  { background-color: #dcfce7; }
+.nokta-swatch-yellow { background-color: #fef3c7; }
+.nokta-swatch-orange { background-color: #ffedd5; }
+.nokta-swatch-red    { background-color: #fee2e2; }
+.nokta-swatch-purple { background-color: #ede9fe; }
+
+.nokta-bg-white { background-color: #ffffff; }
+.nokta-bg-light { background-color: #f6f5f4; }
+.nokta-bg-cream { background-color: #fefce8; }
+.nokta-bg-slate { background-color: #1e293b; }
+
+.nokta-gutter-box {
+  font-family: monospace;
+  font-size: 12px;
+  padding: 0 4px;
+}
+
+.nokta-block-guide {
+  color: @accent_color;
+  font-weight: 700;
+}
+
+.nokta-error-guide {
+  color: @error_color;
+  font-weight: 700;
+}
+
+.nokta-canvas-area:focus-visible {
+  outline: 2px solid alpha(@accent_color, 0.55);
+  outline-offset: -2px;
+}

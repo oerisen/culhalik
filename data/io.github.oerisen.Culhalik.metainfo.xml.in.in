@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Culhalik</name>
+  <summary>Graphviz DOT diagram editor with live preview and drawing assistance</summary>
+  <developer id="io.github.oerisen">
+    <name>İbrahim Özgür ERİŞEN</name>
+  </developer>
+  <description>
+    <p>
+      Culhalik is a modern GNOME 50+ Graphviz DOT editor written in Rust with GTK4 and libadwaita.
+      It combines a syntax-highlighted DOT code editor with a 150ms debounced live SVG preview,
+      block scope visualization, ergonomic symbol insertion, and bidirectional visual drawing tools.
+    </p>
+    <ul>
+      <li>Live SVG preview with 150ms keypress debounce and error recovery</li>
+      <li>Bidirectional visual drawing assistance (add nodes, link edges, style popovers)</li>
+      <li>Multilingual interface: Turkish (TR &amp; Northern Cyprus), Azerbaijani, English (US &amp; UK), German, French, Spanish, and Russian</li>
+      <li>Export to SVG, PNG, and PDF using Graphviz layout engines</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <url type="homepage">https://github.com/oerisen/culhalik</url>
+  <url type="bugtracker">https://github.com/oerisen/culhalik/issues</url>
+  <url type="donation">https://www.cydd.org.tr/sayfa/online-genel-bagis-37/</url>
+  <content_rating type="oars-1.1" />
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </recommends>
+  <releases>
+    <release version="0.1.0" date="2026-12-01">
+      <description>
+        <p>Initial release of Culhalik for GNOME 50+ with live preview, visual drawing tools, built-in environment help, and 9 languages.</p>
+      </description>
+    </release>
+  </releases>
+</component>

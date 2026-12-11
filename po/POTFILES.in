@@ -1,0 +1,10 @@
+data/io.github.oerisen.Culhalik.desktop.in.in
+data/io.github.oerisen.Culhalik.metainfo.xml.in.in
+src/dot/templates.rs
+src/ui/window.rs
+src/ui/editor.rs
+src/ui/canvas.rs
+src/ui/preferences.rs
+src/ui/help_dialog.rs
+src/ui/shortcuts_dialog.rs
+src/ui/about_dialog.rs

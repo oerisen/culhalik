@@ -1,0 +1,7 @@
+/target/
+/build/
+/builddir/
+/.flatpak-builder/
+/repo/
+*.log
+.DS_Store
