@@ -27,6 +27,7 @@ fn main() -> glib::ExitCode {
         .build();
 
     app.connect_startup(|app| {
+        gtk4::Window::set_default_icon_name(config::APP_ID);
         load_css();
         install_accelerators(app);
     });

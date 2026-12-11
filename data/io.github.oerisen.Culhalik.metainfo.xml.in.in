@@ -22,6 +22,7 @@
     </ul>
   </description>
   <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <icon type="stock">@APP_ID@</icon>
   <url type="homepage">https://github.com/oerisen/culhalik</url>
   <url type="bugtracker">https://github.com/oerisen/culhalik/issues</url>
   <url type="donation">https://www.cydd.org.tr/sayfa/online-genel-bagis-37/</url>

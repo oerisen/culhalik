@@ -9,3 +9,4 @@ Categories=Graphics;VectorGraphics;GTK;GNOME;
 MimeType=text/vnd.graphviz;
 Keywords=graphviz;dot;diagram;graph;flowchart;culhalik;
 StartupNotify=true
+StartupWMClass=@APP_ID@
