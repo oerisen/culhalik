@@ -5,7 +5,7 @@
 **Culhalik** (*çulhalık*: ənənəvi əl toxuculuq dəzgahı), GNOME üçün **Rust**, **GTK4** və **Libadwaita** ilə hazırlanmış canlı SVG önizləməli və 10 dil/bölgə dəstəkli Graphviz DOT diaqram redaktorudur.
 
 ## Könüllü İanə
-Culhalik tamamilə pulsuz və açıq mənbəlidir (**Apache-2.0**). İstəsəniz qeyd bölməsinə **`Culhalik`** yazaraq [ÇYDD](https://www.cydd.org.tr/sayfa/online-genel-bagis-37/) və ya [Darüşşafaka Cemiyeti](https://www.darussafaka.org/bagis) qurumuna ianə edə bilərsiniz.
+Culhalik tamamilə pulsuz və açıq mənbəlidir (**Apache-2.0**). İstəsəniz qeyd bölməsinə **`Culhalik`** yazaraq [ÇYDD](https://fonzip.com/cydd/genel-bagis) · [Website (EN)](https://www.cydd.org.tr/pages/about-us-2/) və ya [Darüşşafaka Cemiyeti](https://www.darussafaka.org/en/donation/donation) qurumuna ianə edə bilərsiniz.
 
 ## Layihə Sahibi və Müəllif
 - **Layihə Sahibi:** [İbrahim Özgür ERİŞEN](https://github.com/oerisen)

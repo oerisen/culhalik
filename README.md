@@ -32,8 +32,8 @@ cargo run
 
 If you find this software useful and wish to support equal opportunity in education, you may voluntarily donate to either of the following organizations:
 
-- **Çağdaş Yaşamı Destekleme Derneği (ÇYDD):** [Online Donation](https://www.cydd.org.tr/sayfa/online-genel-bagis-37/)
-- **Darüşşafaka Society (Darüşşafaka Cemiyeti):** [Online Donation](https://www.darussafaka.org/bagis)
+- **Çağdaş Yaşamı Destekleme Derneği (ÇYDD):** [Online Donation](https://fonzip.com/cydd/genel-bagis) · [Website (EN)](https://www.cydd.org.tr/pages/about-us-2/)
+- **Darüşşafaka Society (Darüşşafaka Cemiyeti):** [Online Donation](https://www.darussafaka.org/en/donation/donation)
 
 > When donating, please mention **`Culhalik`** in the donation note/description.
 

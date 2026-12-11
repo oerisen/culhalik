@@ -23,7 +23,9 @@ pub fn show(parent: &impl IsA<gtk4::Widget>) {
         .build();
 
     dialog.add_link("GitHub (oerisen/culhalik)", config::REPO_URL);
+    dialog.add_link("ÇYDD — Website (EN)", config::CYDD_HOME_URL);
     dialog.add_link(&t("Donate: ÇYDD (Note: Culhalik)"), config::CYDD_DONATE_URL);
+    dialog.add_link("Darüşşafaka — Website (EN)", config::DARUSSAFAKA_HOME_URL);
     dialog.add_link(&t("Donate: Darüşşafaka (Note: Culhalik)"), config::DARUSSAFAKA_DONATE_URL);
     dialog.present(Some(parent));
 }

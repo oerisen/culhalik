@@ -551,3 +551,9 @@ msgstr "Donar: ÇYDD (Nota: Culhalik)"
 
 msgid "Donate: Darüşşafaka (Note: Culhalik)"
 msgstr "Donar: Darüşşafaka (Nota: Culhalik)"
+
+msgid "Website"
+msgstr "Sitio web"
+
+msgid "Donate"
+msgstr "Donar"

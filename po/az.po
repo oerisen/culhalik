@@ -551,3 +551,9 @@ msgstr "İanə: ÇYDD (Qeyd: Culhalik)"
 
 msgid "Donate: Darüşşafaka (Note: Culhalik)"
 msgstr "İanə: Darüşşafaka (Qeyd: Culhalik)"
+
+msgid "Website"
+msgstr "Veb-sayt"
+
+msgid "Donate"
+msgstr "İanə et"

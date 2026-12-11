@@ -551,3 +551,9 @@ msgstr "Пожертвовать: ÇYDD (Комментарий: Culhalik)"
 
 msgid "Donate: Darüşşafaka (Note: Culhalik)"
 msgstr "Пожертвовать: Darüşşafaka (Комментарий: Culhalik)"
+
+msgid "Website"
+msgstr "Сайт"
+
+msgid "Donate"
+msgstr "Пожертвовать"

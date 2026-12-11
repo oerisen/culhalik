@@ -5,7 +5,7 @@
 **Culhalik** (traditional Turkish hand-weaving loom) is a modern GNOME Graphviz DOT diagram editor built with **Rust**, **GTK4**, **Libadwaita**, **GtkSourceView 5**, and **librsvg**, featuring 150ms debounced live SVG preview, visual drawing assistance, and 10 languages/locales.
 
 ## Voluntary Donations
-Culhalik is free and open-source software (**Apache-2.0**); the project owner does not accept personal donations. If you find it useful, you may voluntarily donate to [ÇYDD](https://www.cydd.org.tr/sayfa/online-genel-bagis-37/) or [Darüşşafaka Society](https://www.darussafaka.org/bagis) and mention **`Culhalik`** in the donation note.
+Culhalik is free and open-source software (**Apache-2.0**); the project owner does not accept personal donations. If you find it useful, you may voluntarily donate to [ÇYDD](https://fonzip.com/cydd/genel-bagis) · [Website (EN)](https://www.cydd.org.tr/pages/about-us-2/) or [Darüşşafaka Society](https://www.darussafaka.org/en/donation/donation) and mention **`Culhalik`** in the donation note.
 
 ## Ownership & Authorship
 - **Project Owner & Maintainer:** [İbrahim Özgür ERİŞEN](https://github.com/oerisen)

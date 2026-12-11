@@ -9,8 +9,10 @@ pub const DOMAIN: &str = "github.com/oerisen/culhalik";
 pub const WEBSITE_URL: &str = "https://github.com/oerisen/culhalik";
 pub const REPO_URL: &str = "https://github.com/oerisen/culhalik";
 pub const ISSUE_URL: &str = "https://github.com/oerisen/culhalik/issues";
-pub const CYDD_DONATE_URL: &str = "https://www.cydd.org.tr/sayfa/online-genel-bagis-37/";
-pub const DARUSSAFAKA_DONATE_URL: &str = "https://www.darussafaka.org/bagis";
+pub const CYDD_HOME_URL: &str = "https://www.cydd.org.tr/pages/about-us-2/";
+pub const CYDD_DONATE_URL: &str = "https://fonzip.com/cydd/genel-bagis";
+pub const DARUSSAFAKA_HOME_URL: &str = "https://www.darussafaka.org/en";
+pub const DARUSSAFAKA_DONATE_URL: &str = "https://www.darussafaka.org/en/donation/donation";
 pub const GETTEXT_PACKAGE: &str = "culhalik";
 
 pub const LOCALEDIR: Option<&str> = option_env!("CULHALIK_LOCALEDIR");

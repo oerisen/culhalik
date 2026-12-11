@@ -192,15 +192,19 @@ fn build_support_education_group(parent: &impl IsA<gtk4::Widget>) -> adw::Prefer
 
     let cydd_sub = t("Online General Donation — Note: Culhalik");
     let dar_sub = t("Online Donation — Note: Culhalik");
-    for (title, subtitle, url) in [
+    let web_label = t("Website");
+    let donate_label = t("Donate");
+    for (title, subtitle, home_url, donate_url) in [
         (
             "Çağdaş Yaşamı Destekleme Derneği (ÇYDD)",
             cydd_sub.as_str(),
+            crate::config::CYDD_HOME_URL,
             crate::config::CYDD_DONATE_URL,
         ),
         (
             "Darüşşafaka Cemiyeti",
             dar_sub.as_str(),
+            crate::config::DARUSSAFAKA_HOME_URL,
             crate::config::DARUSSAFAKA_DONATE_URL,
         ),
     ] {
@@ -209,23 +213,35 @@ fn build_support_education_group(parent: &impl IsA<gtk4::Widget>) -> adw::Prefer
             .subtitle(subtitle)
             .activatable(true)
             .build();
-        let btn = gtk4::Button::builder()
-            .icon_name("adw-external-link-symbolic")
+        let web_btn = gtk4::Button::builder()
+            .label(&web_label)
             .valign(gtk4::Align::Center)
             .css_classes(["flat"])
-            .tooltip_text(url)
+            .tooltip_text(home_url)
             .build();
-        let url_s = url.to_string();
+        let home_s = home_url.to_string();
+        let win_home = parent.root().and_then(|r| r.downcast::<gtk4::Window>().ok());
+        web_btn.connect_clicked(move |_| {
+            gtk4::UriLauncher::new(&home_s).launch(win_home.as_ref(), gtk4::gio::Cancellable::NONE, |_| {});
+        });
+        let donate_btn = gtk4::Button::builder()
+            .label(&donate_label)
+            .valign(gtk4::Align::Center)
+            .css_classes(["suggested-action"])
+            .tooltip_text(donate_url)
+            .build();
+        let url_s = donate_url.to_string();
         let win_opt = parent.root().and_then(|r| r.downcast::<gtk4::Window>().ok());
-        btn.connect_clicked(move |_| {
+        donate_btn.connect_clicked(move |_| {
             gtk4::UriLauncher::new(&url_s).launch(win_opt.as_ref(), gtk4::gio::Cancellable::NONE, |_| {});
         });
-        let url_s2 = url.to_string();
+        let url_s2 = donate_url.to_string();
         let win_opt2 = parent.root().and_then(|r| r.downcast::<gtk4::Window>().ok());
         row.connect_activated(move |_| {
             gtk4::UriLauncher::new(&url_s2).launch(win_opt2.as_ref(), gtk4::gio::Cancellable::NONE, |_| {});
         });
-        row.add_suffix(&btn);
+        row.add_suffix(&web_btn);
+        row.add_suffix(&donate_btn);
         group.add(&row);
     }
     group
